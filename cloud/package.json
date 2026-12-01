@@ -9,6 +9,6 @@
     "deploy": "node scripts/deploy.mjs"
   },
   "devDependencies": {
-    "wrangler": "4.164.0"
+    "wrangler": "4.169.0"
   }
 }
